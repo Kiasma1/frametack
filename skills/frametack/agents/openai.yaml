@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrameTack"
+  short_description: "本地比较 HTML 与桌面、手机截图，定位批注并跟踪修复复核"
+  default_prompt: "用 $frametack 后台采集并评审这些界面，在画布上标注问题，给出可操作的对比与复核结果。"

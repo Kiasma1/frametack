@@ -1,0 +1,38 @@
+{
+  "name": "frametack",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Pin feedback on local HTML and screenshots, compare versions, and verify UI fixes with evidence.",
+  "license": "MIT",
+  "bin": {
+    "frametack": "bin/frametack.mjs"
+  },
+  "repository": "github:Kiasma1/frametack",
+  "files": [
+    "bin",
+    "lib",
+    "web",
+    "examples",
+    "skills",
+    "docs/format.md",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "banner.png",
+    "docs/board.png"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=2 test/*.test.mjs",
+    "demo": "node bin/frametack.mjs --demo",
+    "start": "node bin/frametack.mjs",
+    "test:browser": "node --test test/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  },
+  "homepage": "https://github.com/Kiasma1/frametack#readme",
+  "bugs": "https://github.com/Kiasma1/frametack/issues"
+}
